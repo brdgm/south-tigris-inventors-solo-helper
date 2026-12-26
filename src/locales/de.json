@@ -1,0 +1,242 @@
+{
+  "gameTitle": "Erfinder des Südtigris",
+  "home": {
+    "title": "Erfinder des Südtigris Solo Helper",
+    "play1": "Spiele <a href='https://boardgamegeek.com/boardgame/378387/inventors-of-the-south-tigris' target='_blank' rel='noopener'><b>Erfinder des Südtigris</b></a> solo gegen einen künstlichen Gegner.",
+    "play2": "Diese Applikation ersetzt die Plankarten und führt dich durch das Spiel und das Solo-Regelwerk. Sie verwaltet den Dummy-Spieler und unterstützt alle Schwierigkeitsgrade.",
+    "play3": "Du kannst auch mit der Erweiterung <a href='https://boardgamegeek.com/boardgameexpansion/427132/inventors-of-the-south-tigris-era-of-experts' target='_blank' rel='noopener'>Ära der Experten</a> spielen.",
+    "feedback": "Diskussion und Feedback:"
+  },
+  "setup": {
+    "title": "Konfiguration",
+    "eraOfExpertsDifficultyLevelWarning": "Mit der Erweiterung <b>Ära der Experten</b> solltest du auf <b>Schwierigkeitsgrad 4</b> spielen.",
+    "eraOfExpertsRoundCountWarning": "Mit der Erweiterung <b>Ära der Experten</b> solltest du das kürzere Spiel mit <b>3 Runden</b> spielen.",
+    "difficultyLevel": {
+      "title": "Schwierigkeitsgrad",
+      "easy": "Leicht",
+      "hard": "Schwer",
+      "level2up": "3 zusätzliches Silber und je 1 zusätzlicher Einfluss pro Gilde beim Spielaufbau",
+      "level3up": "1 zusätzliche Würfel-Plankarte pro Runde",
+      "level4up": "1 zusätzliche Arbeiter-Plankarte pro Runde"
+    },
+    "roundCountSelection": {
+      "title": "Anzahl Runden"
+    },
+    "expansions": {
+      "title": "Erweiterungen",
+      "era-of-experts": "Ära der Experten"
+    }
+  },
+  "setupBot": {
+    "title": "Spielaufbau Gegner",
+    "instructions": {
+      "generalIntro": "Baue Erfinder des Südtigris wie für ein Spiel mit 2 Personen über {roundCount} Runden auf, mit einigen Änderungen:",
+      "reveal3DeviceBoards": "Decke in der ersten Spalte nur <b>3 Apparattableaus</b> auf. Im Solospiel dürfen in jeder Spalte <b>nie mehr als 3 Apparattableaus</b> liegen.",
+      "columns2OneDeviceBoard": "Lege in die zweite Spalte nur <b>1 Apparattableau</b> mit neutralem Erfindungsplättchen.",
+      "botIntro": "Führe für deinen Gegner nicht den Spieleraufbau auf den Seiten 6-7 durch. Weise ihm stattdessen eine Spielerfarbe zu und gib ihm nur folgendes Material:",
+      "workers": "Lege seine 3 Arbeiter in seinen Spielbereich.",
+      "influence": "Lege <b>{count} Einfluss deines Gegners in jede Gilde</b>. Lege seinen restlichen Einfluss als Vorrat bereit.",
+      "tents4Rounds": "Lege seine 4 Zelte bereit und stelle sein Schiff auf das äußere linke Flussfeld des Spielbretts.",
+      "tents3RoundsTent1": "Stelle ein Zelt des Gegners auf das erste Feld des mittleren Zeltbereichs. Er erhält dafür sofort <b>1 zusätzlichen Einfluss in der schwarzen Gilde</b>.",
+      "tents3Rounds": "Lege seine restlichen 3 Zelte bereit und stelle sein Schiff auf das äußere linke Flussfeld des Spielbretts.",
+      "publishedDevice3Rounds": "Bringe einen veröffentlichten Apparat mit einer zufälligen Apparatkarte und einem neutralen Erfindungsplättchen ins Spiel. Lege Einfluss deines Gegners darauf, um ihn als Erbauer und Veröffentlicher zu kennzeichnen.",
+      "shuffleInventionsTiles": "Mische seine Erfindungsplättchen und lege sie als verdeckten Nachziehstapel bereit.",
+      "noSchemeCards": "Der Gegner benötigt keine Plankarten - der Kartenstapel und das Silber des Gegners werden von dieser Applikation verwaltet. Wenn du Hilfe zu einer Aktion des Gegners brauchst, tippe auf die Aktion, um die Regeln anzuzeigen."
+    },
+    "dummyPlayer": {
+      "title": "Spielaufbau Dummy-Spieler",
+      "preparation": {
+        "title": "Der Dummy-Spieler und sein Kartenstapel werden von der Applikation verwaltet. Vorbereitung:",
+        "unusedPlayerColor": "Wähle eine unbenutzte Spielerfarbe.",
+        "ship": "Stelle das Schiff dieser Farbe auf das äußere linke Feld des Flusses.",
+        "tentInfluence": "Lege außerdem 1 Zelt und 12 Einfluss dieser Farbe als Vorrat bereit."
+      }
+    },
+    "ruleChanges": {
+      "title": "Regeländerungen",
+      "ignoreIcons": "Dein Gegner ignoriert alle Symbole auf dem Spielbrett, den Apparattableaus, Apparatkarten und Erfindungsplättchen, sofern nicht ausdrücklich anders angegeben.",
+      "influenceLimit": "Muss dein Gegner Einfluss in eine Gilde legen, hat aber keinen mehr in seinem Vorrat, legt er einfach keinen. Muss er Einfluss auf einen Apparat legen, hat aber keinen mehr, nimm 1 Einfluss aus der äußeren linken Gilde, in der er Einfluss hat.",
+      "focus": "Bei vielen Aufgaben muss dein Gegner einen Schwerpunkt nutzen. Dazu dienen die Zahlen und Farben, die bei jeder Aktion angezeigt werden. Die Zahlen zeigen, ob er die oberste, mittlere oder unterste Reihe bevorzugt. Ist keine der 3 Möglichkeiten verfügbar, ist die Aktion nicht möglich. Die Farben zeigen, welche Würfel er beim Testen von Apparaten bevorzugt.",
+      "publishBotDevice": "Wenn du einen Apparat veröffentlichst, den dein Gegner erfunden hat, musst du ihm wie gewohnt 1 Silber zahlen."
+    }
+  },
+  "roundStart": {
+    "title": "Rundenbeginn",
+    "royaltiesIncome": {
+      "title": "Tantiemen und Einkommen",
+      "instruction": "Spieler: Erhalte Tantiemen und Einkommen (Reihenfolge frei wählbar)."
+    },
+    "dummyPlayer": {
+      "title": "Dummy-Spieler",
+      "influence": "Lege Einfluss in der Farbe des Dummy-Spielers in die angegebenen Gilden.",
+      "moveShip": "Bewege das Schiff des Dummy-Spielers um die angegebene Anzahl Felder auf dem Fluss vorwärts. Beachte, dass es keine Werkstattplättchen einsammelt oder aufdeckt und leere Felder nicht überspringt, wie es Spieler tun.",
+      "dummyTokens": "Lege die angegebenen Dummy-Marker auf die entsprechenden Felder. 2 davon blockieren in dieser Runde Felder, der dritte sorgt dafür, dass die Nutzung eines Feldes 1 zusätzlichen Einfluss kostet."
+    }
+  },
+  "roundTurnPlayer": {
+    "title": "Spieler",
+    "execute": "Führe deinen Zug aus.",
+    "botSilver": "Silber, das du an den Gegner zahlst:",
+    "placeTent": "Zelt aufstellen",
+    "placeTentConfirm": "Wähle das Feld für dein Zelt:",
+    "placeDummyPlayerTent": "Stelle das Zelt des Dummy-Spielers auf ein verfügbares Zeltfeld."
+  },
+  "roundTurnBot": {
+    "title": "Gegner",
+    "executed": "Ausgeführt",
+    "notPossible": "Nicht möglich",
+    "placeTent": {
+      "title": "Vom Gegner gewähltes Zeltfeld:",
+      "envoy": "Der Gegner erhält in der nächsten Runde 1 zusätzliche Arbeiter-Plankarte <i>(wird von der Applikation verwaltet)</i>.",
+      "hireCamel": "Der Gegner erhält in der nächsten Runde 1 zusätzliche Würfel-Plankarte <i>(wird von der Applikation verwaltet)</i>.",
+      "notSelected": "Bitte wähle das Zeltfeld des Gegners aus."
+    }
+  },
+  "roundEnd": {
+    "title": "Rundenende",
+    "brightenUnusedDice": "Spieler: Ungenutzte Würfel erleuchten.",
+    "exhaustUsedDice": "Spieler: Eingesetzte Würfel erschöpfen.",
+    "returnHiredCamels": "Spieler: Gemietete Kamele verdecken.",
+    "retrieveWorkers": "Arbeiter zurücknehmen.",
+    "raiseTents": {
+      "title": "Zelte verlagern",
+      "influence": "Wenn der Gegner sein Zelt verlagert, erhält er den Einfluss, den es dabei abdeckt.",
+      "dummyPlayer": "Entferne das Zelt des Dummy-Spielers vom Spielbrett."
+    }
+  },
+  "gameEnd": {
+    "title": "Spielende",
+    "difficulty": "Schwierigkeitsgrad",
+    "scoring": {
+      "title": "Siegpunkte",
+      "guildMajorities": "Gildenmehrheiten",
+      "royaltiesTrack": "Tantiemenleiste",
+      "researchTiles": "Einfluss auf Forschungsplättchen",
+      "craftspeople": "Handwerker",
+      "workshopTiles": "Werkstattplättchen",
+      "inventionTiles": "Erfindungsplättchen",
+      "builderPublisherInfluence": "Einfluss als Erbauer & Veröffentlicher",
+      "builtPublishedDevices": "Gebaute und veröffentlichte Apparate",
+      "remainingSilverDeviceCards": "Übriges Silber & Apparatkarten",
+      "totalVP": "Gesamt SP"
+    }
+  },
+  "sideBar": {
+    "round": "Runde {round}",
+    "turn": "Zug {turn}"
+  },
+  "difficultyLevel": {
+    "1": "Stufe 1",
+    "2": "Stufe 2",
+    "3": "Stufe 3",
+    "4": "Stufe 4"
+  },
+  "roundCount": {
+    "4": "Standard (4 Runden)",
+    "3": "Kürzer (3 Runden)"
+  },
+  "rules": {
+    "action": {
+      "general": {
+        "silverCost": "Die Aktion ist nur möglich, wenn der Gegner die angegebene Menge Silber ausgeben kann <i>(wird von der Applikation verwaltet)</i>.",
+        "influenceCost": "Die Aktion ist nur möglich, wenn der Gegner den angegebenen Einfluss ausgeben kann.",
+        "influenceBonus": "Der Gegner legt den angegebenen Einfluss in die Gilde(n).",
+        "silverBonus": "Der Gegner erhält die angegebene Menge Silber <i>(wird von der Applikation verwaltet)</i>.",
+        "workerPlacement": "Die Aktion ist nur möglich, wenn der Gegner einen Arbeiter auf eines der angegebenen Felder einsetzen kann (in der bevorzugten Reihenfolge)."
+      },
+      "invent": {
+        "title": "Erfinden",
+        "chooseDevice": "Dein Gegner nutzt seinen Zahlenschwerpunkt, um einen bestimmten Apparat zu erfinden.",
+        "deviceCard": "Ist ein Apparattableau verfügbar, decke die oberste Apparatkarte vom Nachziehstapel auf. Ergibt sie dort mindestens 1 Einfluss-Übereinstimmung, lege sie auf dieses Apparattableau. Falls nicht, wirf sie ab und decke eine neue Apparatkarte auf. Wiederhole das, bis es mindestens 1 Übereinstimmung gibt.",
+        "gainInfluence": "Nach dem Legen der Apparatkarte erhält dein Gegner 1 Einfluss für jede Übereinstimmung. Nimm das oberste Erfindungsplättchen von seinem Nachziehstapel und lege es auf den Apparat. Er ignoriert alle anderen Kosten und Effekte, die Spieler sonst beachten müssen."
+      },
+      "build": {
+        "title": "Bauen",
+        "buildDevice": "Dein Gegner nutzt seinen Zahlenschwerpunkt, um einen bereits erfundenen Apparat zu bauen.",
+        "turnOverTile": "Drehe das Erfindungsplättchen wie gewohnt um und verschiebe es. War es dein Erfindungsplättchen, erhältst du trotzdem den Effekt. Lege seinen Einfluss auf das Erbauerfeld des Apparattableaus und verschiebe das Tableau in die oberste mögliche Reihe der nächsten Spalte."
+      },
+      "publish": {
+        "title": "Veröffentlichen",
+        "publishDevice": "Dein Gegner nutzt seinen Zahlenschwerpunkt, um einen bereits gebauten Apparat zu veröffentlichen. Warst du der Erfinder, erhalte 1 Silber aus dem allgemeinen Vorrat.",
+        "moveDeviceBoard": "Lege seinen Einfluss auf das Veröffentlicherfeld des Apparattableaus und verschiebe das Tableau in die oberste mögliche Reihe der nächsten Spalte. Schiebe andere gebaute Apparate nicht nach oben, wenn über ihnen Plätze frei werden."
+      },
+      "test": {
+        "title": "Testen",
+        "chooseDie": "Dein Gegner nutzt seinen Farbschwerpunkt, um die Farbe des Würfels zu bestimmen, den er einsetzt. Gibt es auf gebauten und veröffentlichten Apparaten kein Feld dieser Farbe, wählt er die nächste bevorzugte Farbe.",
+        "chooseDeviceBoard": "Bestimme anhand seiner bevorzugten Zahlen, in welche Reihe er den farbigen Würfel legt. Gibt es in dieser Reihe mindestens 1 verfügbares Feld, legt er ihn auf den äußeren linken gebauten oder veröffentlichten Apparat dieser Reihe.",
+        "rollDie": "Nimm den farbigen Würfel aus dem allgemeinen Vorrat und wirf ihn. Lege ihn auf das angegebene Apparattableau <i>(es spielt keine Rolle, ob das Ergebnis niedriger ist als andere Würfel auf diesem Apparattableau)</i>.",
+        "gainInfluence": "Verdeckt der Würfel ein Einflusssymbol, erhält dein Gegner 1 Einfluss dieser Farbe.",
+        "advanceShip": "Bewege sein Schiff um die angegebene Anzahl Felder vorwärts. Dabei gelten dieselben Bewegungsregeln wie für dich."
+      },
+      "research": {
+        "title": "Forschen",
+        "researchSpaces": {
+          "title": "Er forscht nur auf Feldern, die vollständig leer sind - ohne Werkstattplättchen und ohne Forschungsplättchen. Er bevorzugt die Felder immer in dieser Reihenfolge:",
+          "currentSection": "Das äußere linke leere Feld in dem Flussabschnitt, in dem sich sein Schiff befindet, aber nicht rechts von seinem Schiff.",
+          "previousSection": "Das äußere linke leere Feld in dem Flussabschnitt links von dem Abschnitt, in dem sich sein Schiff befindet.",
+          "entireRiver": "Das äußere linke leere Feld auf dem gesamten Fluss, auch wenn es rechts von seinem Schiff liegt."
+        },
+        "researchTile": "Lege nach der Auswahl eines Feldes seinen Einfluss auf das linke Einflussfeld. Decke das oberste Forschungsplättchen vom Nachziehstapel dieses Flussabschnitts auf und lege es offen auf das Feld. Er ignoriert alle Symbole auf Forschungsplättchen."
+      },
+      "influence": {
+        "title": "Einfluss"
+      },
+      "silver": {
+        "title": "Silber"
+      },
+      "advanceShip": {
+        "title": "Schiff vorwärtsbewegen",
+        "moveShip": "Bewege sein Schiff 1 Feld vorwärts. Dabei gelten dieselben Bewegungsregeln wie für dich.",
+        "selectAction": "Wähle unten aus, auf welchem Feld das Schiff seine Bewegung beendet hat."
+      },
+      "addDiceReserveCard": {
+        "title": "Würfel-Reservekarte hinzufügen",
+        "instruction": "Dein Gegner mischt die oberste Würfel-Plankarte vom Reservestapel in seinen Nachziehstapel <i>(wird von der Applikation verwaltet)</i>."
+      },
+      "addWorkerReserveCard": {
+        "title": "Arbeiter-Reservekarte hinzufügen",
+        "instruction": "Dein Gegner mischt die oberste Arbeiter-Plankarte vom Reservestapel in seinen Nachziehstapel <i>(wird von der Applikation verwaltet)</i>."
+      },
+      "workshopTile": {
+        "title": "Werkstattplättchen",
+        "instruction": "Lege das Werkstattplättchen für die Schlusswertung verdeckt in seinen Vorrat."
+      },
+      "riverEnd": {
+        "title": "Ende des Flusses",
+        "workshopTile": "Beendet er seine Bewegung auf dem letzten Feld des Flusses, nimm dort das oberste Werkstattplättchen. Ist der Nachziehstapel leer, nimm das äußere rechte Werkstattplättchen vom Fluss.",
+        "noWorkshopTiles": "Sind keine Werkstattplättchen mehr vorhanden, erhält er 2 Silber.",
+        "selectAction": "Wähle unten aus, welche Aktion er am Ende des Flusses ausgeführt hat."
+      },
+      "tent": {
+        "title": "Zelt aufstellen",
+        "placeTent": "Das braune Zeltsymbol zeigt, auf welches der 5 Felder des Spielbretts er sein Zelt stellen möchte. Ist dieses Feld blockiert, nimmt er das nächste Feld rechts davon und beginnt gegebenenfalls wieder ganz links.",
+        "dummyPlayerTent": "Das weiße Zeltsymbol zeigt, wohin er das Zelt des Dummy-Spielers stellt."
+      }
+    }
+  },
+  "notfound": {
+    "title": "Nicht Gefunden"
+  },
+  "action": {
+    "playGame": "Spielen",
+    "startGame": "Spiel starten",
+    "next": "Weiter",
+    "nextRound": "Nächste Runde",
+    "abortGame": "Spiel abbrechen",
+    "abortGameConfirm": "Das aktuelle Spiel wird abgebrochen - bist du sicher?",
+    "endGame": "Spiel beenden",
+    "endGameConfirm": "Dieses Spiel wird beendet - bist du sicher?",
+    "cancel": "Abbrechen",
+    "backToHome": "Zurück zum Anfang",
+    "back": "Zurück",
+    "close": "Schließen",
+    "ok": "OK"
+  },
+  "footer": {
+    "credits": "Credits"
+  },
+  "serviceWorkerUpdatedRefresh": {
+    "title": "Applikation neu laden",
+    "notice": "Die Applikation wurde aktualisiert - möchtest du die Seite neu laden um die neueste Version zu nutzen?"
+  }
+}
